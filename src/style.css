@@ -1,5 +1,79 @@
 @import "bootstrap/dist/css/bootstrap.min.css";
 
-body{
+body {
+    background: green;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.card {
+    width: 200px;
+    height: 300px;
+    border-radius: 15px;
+    border: 2px solid #ccc;
     background: white;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 4px 4px 10px rgba(0,0,0,0.3);
+}
+
+.top-left {
+    position: absolute;
+    top: 10px;
+    left: 15px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.bottom-right {
+    position: absolute;
+    bottom: 10px;
+    right: 15px;
+    font-size: 24px;
+    font-weight: bold;
+    transform: rotate(180deg);
+}
+
+.symbol {
+    font-size: 80px;
+}
+
+.heart .top-left,
+.heart .bottom-right,
+.heart .symbol {
+    color: red;
+}
+
+.diamond .top-left,
+.diamond .bottom-right,
+.diamond .symbol {
+    color: red;
+}
+
+.spade .top-left,
+.spade .bottom-right,
+.spade .symbol {
+    color: black;
+}
+
+.club .top-left,
+.club .bottom-right,
+.club .symbol {
+    color: black;
+}
+
+#card-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.card {
+    width: 300px;
+    height: 450px;
 }
